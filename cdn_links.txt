@@ -1,0 +1,3 @@
+# MULTIPLIED LINKS (2 total across 1 sites via standard):
+https://cdn.jsdelivr.net/gh/zayd-the-gr8/isle-demo-dy177@main/v0001/isle-demo.svg
+https://fastly.jsdelivr.net/gh/zayd-the-gr8/isle-demo-dy177@main/v0001/isle-demo.svg
